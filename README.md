@@ -1,2 +1,2 @@
-# Shubham_DervOps
+# Shubham_DevOps
 Devops Notes
